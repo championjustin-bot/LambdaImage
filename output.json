@@ -1,0 +1,435 @@
+{
+    "Labels": [
+        {
+            "Name": "City",
+            "Confidence": 100,
+            "Instances": [],
+            "Parents": [],
+            "Aliases": [
+                {
+                    "Name": "Town"
+                }
+            ],
+            "Categories": [
+                {
+                    "Name": "Buildings and Architecture"
+                }
+            ]
+        },
+        {
+            "Name": "Road",
+            "Confidence": 100,
+            "Instances": [],
+            "Parents": [],
+            "Aliases": [],
+            "Categories": [
+                {
+                    "Name": "Transport and Logistics"
+                }
+            ]
+        },
+        {
+            "Name": "Street",
+            "Confidence": 100,
+            "Instances": [],
+            "Parents": [
+                {
+                    "Name": "City"
+                },
+                {
+                    "Name": "Road"
+                },
+                {
+                    "Name": "Urban"
+                }
+            ],
+            "Aliases": [],
+            "Categories": [
+                {
+                    "Name": "Buildings and Architecture"
+                }
+            ]
+        },
+        {
+            "Name": "Urban",
+            "Confidence": 100,
+            "Instances": [],
+            "Parents": [],
+            "Aliases": [],
+            "Categories": [
+                {
+                    "Name": "Colors and Visual Composition"
+                }
+            ]
+        },
+        {
+            "Name": "Downtown",
+            "Confidence": 99.7671890258789,
+            "Instances": [],
+            "Parents": [
+                {
+                    "Name": "City"
+                },
+                {
+                    "Name": "Urban"
+                }
+            ],
+            "Aliases": [],
+            "Categories": [
+                {
+                    "Name": "Buildings and Architecture"
+                }
+            ]
+        },
+        {
+            "Name": "Neighborhood",
+            "Confidence": 97.9327621459961,
+            "Instances": [],
+            "Parents": [],
+            "Aliases": [],
+            "Categories": [
+                {
+                    "Name": "Buildings and Architecture"
+                }
+            ]
+        },
+        {
+            "Name": "Alley",
+            "Confidence": 96.6636734008789,
+            "Instances": [],
+            "Parents": [
+                {
+                    "Name": "City"
+                },
+                {
+                    "Name": "Road"
+                },
+                {
+                    "Name": "Street"
+                },
+                {
+                    "Name": "Urban"
+                }
+            ],
+            "Aliases": [
+                {
+                    "Name": "Alleyway"
+                }
+            ],
+            "Categories": [
+                {
+                    "Name": "Buildings and Architecture"
+                }
+            ]
+        },
+        {
+            "Name": "Architecture",
+            "Confidence": 95.17051696777344,
+            "Instances": [],
+            "Parents": [],
+            "Aliases": [],
+            "Categories": [
+                {
+                    "Name": "Buildings and Architecture"
+                }
+            ]
+        },
+        {
+            "Name": "Building",
+            "Confidence": 95.17051696777344,
+            "Instances": [
+                {
+                    "BoundingBox": {
+                        "Width": 0.05312815308570862,
+                        "Height": 0.3717007637023926,
+                        "Left": 0.42138993740081787,
+                        "Top": 0.4253223240375519
+                    },
+                    "Confidence": 57.728885650634766
+                },
+                {
+                    "BoundingBox": {
+                        "Width": 0.3651154339313507,
+                        "Height": 0.8835275173187256,
+                        "Left": 0.6348845958709717,
+                        "Top": 0.0029954351484775543
+                    },
+                    "Confidence": 56.71399688720703
+                }
+            ],
+            "Parents": [
+                {
+                    "Name": "Architecture"
+                }
+            ],
+            "Aliases": [],
+            "Categories": [
+                {
+                    "Name": "Buildings and Architecture"
+                }
+            ]
+        },
+        {
+            "Name": "Cityscape",
+            "Confidence": 95.17051696777344,
+            "Instances": [],
+            "Parents": [
+                {
+                    "Name": "Architecture"
+                },
+                {
+                    "Name": "Building"
+                },
+                {
+                    "Name": "Urban"
+                }
+            ],
+            "Aliases": [],
+            "Categories": [
+                {
+                    "Name": "Buildings and Architecture"
+                }
+            ]
+        },
+        {
+            "Name": "Path",
+            "Confidence": 85.05877685546875,
+            "Instances": [],
+            "Parents": [],
+            "Aliases": [],
+            "Categories": [
+                {
+                    "Name": "Nature and Outdoors"
+                }
+            ]
+        },
+        {
+            "Name": "Person",
+            "Confidence": 83.41223907470703,
+            "Instances": [
+                {
+                    "BoundingBox": {
+                        "Width": 0.03312663361430168,
+                        "Height": 0.2565068304538727,
+                        "Left": 0.06282299757003784,
+                        "Top": 0.5874879956245422
+                    },
+                    "Confidence": 83.41223907470703
+                },
+                {
+                    "BoundingBox": {
+                        "Width": 0.026457367464900017,
+                        "Height": 0.22151069343090057,
+                        "Left": 0.09846726804971695,
+                        "Top": 0.6192806959152222
+                    },
+                    "Confidence": 76.01068878173828
+                },
+                {
+                    "BoundingBox": {
+                        "Width": 0.021436816081404686,
+                        "Height": 0.17657701671123505,
+                        "Left": 0.008118885569274426,
+                        "Top": 0.6453326940536499
+                    },
+                    "Confidence": 66.19729614257812
+                }
+            ],
+            "Parents": [],
+            "Aliases": [
+                {
+                    "Name": "Human"
+                }
+            ],
+            "Categories": [
+                {
+                    "Name": "Person Description"
+                }
+            ]
+        },
+        {
+            "Name": "Night Life",
+            "Confidence": 82.31932067871094,
+            "Instances": [],
+            "Parents": [
+                {
+                    "Name": "Urban"
+                }
+            ],
+            "Aliases": [],
+            "Categories": [
+                {
+                    "Name": "Travel and Adventure"
+                }
+            ]
+        },
+        {
+            "Name": "Gas Pump",
+            "Confidence": 80.929443359375,
+            "Instances": [
+                {
+                    "BoundingBox": {
+                        "Width": 0.054262153804302216,
+                        "Height": 0.27733343839645386,
+                        "Left": 0.7139118313789368,
+                        "Top": 0.6126958727836609
+                    },
+                    "Confidence": 80.929443359375
+                },
+                {
+                    "BoundingBox": {
+                        "Width": 0.025209622457623482,
+                        "Height": 0.2352234572172165,
+                        "Left": 0.27278366684913635,
+                        "Top": 0.691211462020874
+                    },
+                    "Confidence": 79.4813003540039
+                },
+                {
+                    "BoundingBox": {
+                        "Width": 0.06948783248662949,
+                        "Height": 0.2404284030199051,
+                        "Left": 0.2238774448633194,
+                        "Top": 0.6775293350219727
+                    },
+                    "Confidence": 71.46428680419922
+                }
+            ],
+            "Parents": [
+                {
+                    "Name": "Machine"
+                },
+                {
+                    "Name": "Pump"
+                }
+            ],
+            "Aliases": [],
+            "Categories": [
+                {
+                    "Name": "Vehicles and Automotive"
+                }
+            ]
+        },
+        {
+            "Name": "Machine",
+            "Confidence": 80.929443359375,
+            "Instances": [],
+            "Parents": [],
+            "Aliases": [],
+            "Categories": [
+                {
+                    "Name": "Tools and Machinery"
+                }
+            ]
+        },
+        {
+            "Name": "Pump",
+            "Confidence": 80.929443359375,
+            "Instances": [],
+            "Parents": [
+                {
+                    "Name": "Machine"
+                }
+            ],
+            "Aliases": [],
+            "Categories": [
+                {
+                    "Name": "Tools and Machinery"
+                }
+            ]
+        },
+        {
+            "Name": "Car",
+            "Confidence": 76.44278717041016,
+            "Instances": [
+                {
+                    "BoundingBox": {
+                        "Width": 0.04370575025677681,
+                        "Height": 0.04363328590989113,
+                        "Left": 0.4908358156681061,
+                        "Top": 0.7528802752494812
+                    },
+                    "Confidence": 76.44278717041016
+                }
+            ],
+            "Parents": [
+                {
+                    "Name": "Transportation"
+                },
+                {
+                    "Name": "Vehicle"
+                }
+            ],
+            "Aliases": [
+                {
+                    "Name": "Automobile"
+                }
+            ],
+            "Categories": [
+                {
+                    "Name": "Vehicles and Automotive"
+                }
+            ]
+        },
+        {
+            "Name": "Transportation",
+            "Confidence": 76.44278717041016,
+            "Instances": [],
+            "Parents": [],
+            "Aliases": [],
+            "Categories": [
+                {
+                    "Name": "Vehicles and Automotive"
+                }
+            ]
+        },
+        {
+            "Name": "Vehicle",
+            "Confidence": 76.44278717041016,
+            "Instances": [],
+            "Parents": [
+                {
+                    "Name": "Transportation"
+                }
+            ],
+            "Aliases": [],
+            "Categories": [
+                {
+                    "Name": "Vehicles and Automotive"
+                }
+            ]
+        },
+        {
+            "Name": "Metropolis",
+            "Confidence": 55.2915153503418,
+            "Instances": [],
+            "Parents": [
+                {
+                    "Name": "City"
+                },
+                {
+                    "Name": "Urban"
+                }
+            ],
+            "Aliases": [],
+            "Categories": [
+                {
+                    "Name": "Buildings and Architecture"
+                }
+            ]
+        },
+        {
+            "Name": "Suburb",
+            "Confidence": 55.13473892211914,
+            "Instances": [],
+            "Parents": [],
+            "Aliases": [],
+            "Categories": [
+                {
+                    "Name": "Buildings and Architecture"
+                }
+            ]
+        }
+    ],
+    "LabelModelVersion": "3.0"
+}
